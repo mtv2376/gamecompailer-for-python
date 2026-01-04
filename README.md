@@ -1,0 +1,2 @@
+start writing your first lines of code for 3D Python graphics using gameecompailer. it has its own syntax (Domain specific language), if you learn it, you can write good projects using only gamecompailer!
+gamecompailer is an advanced library for creating simple yet powerful 3D graphics, with open-source code. the library is only for educational purposes. the library is also for modifications. the library also has Russian comments (because I'm Russian)
